@@ -32,8 +32,7 @@ const navigation = [
     href: "#accueil",
     icon: Home,
     subItems: [
-      { name: "Profil", href: "#accueil", icon: User },
-      { name: "Parcours", href: "#parcours", icon: GraduationCap },
+      
     ],
   },
   {
@@ -92,7 +91,6 @@ const navigation = [
     ],
   },
   { name: "Veille Tech", href: "#veille", icon: Eye },
-  { name: "Competences", href: "#competences", icon: Wrench },
   { name: "Certification", href: "#certifications", icon: Award },
   { name: "Contact", href: "#contact", icon: Mail },
 ]
