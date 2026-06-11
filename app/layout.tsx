@@ -40,7 +40,7 @@ export default function RootLayout({
   return (
     <html lang="fr" className="bg-background" suppressHydrationWarning>
       <body className={`font-sans antialiased`}>
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
+        <ThemeProvider attribute="class" defaultTheme="light">
           {children}
         </ThemeProvider>
         <Analytics />
